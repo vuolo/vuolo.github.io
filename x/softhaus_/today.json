@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-06",
-  "id": "20261206-am-cliff-house",
-  "caption": "a house on a cliff like this.",
+  "date": "2026-12-07",
+  "id": "20261207-am-pink-room",
+  "caption": "a room this pink.",
   "images": [
-    "https://vuolo.github.io/x/softhaus_/01.jpg?v=20261206-0640",
-    "https://vuolo.github.io/x/softhaus_/02.jpg?v=20261206-0640",
-    "https://vuolo.github.io/x/softhaus_/03.jpg?v=20261206-0640",
-    "https://vuolo.github.io/x/softhaus_/04.jpg?v=20261206-0640"
+    "https://vuolo.github.io/x/softhaus_/01.jpg?v=20261207-0636",
+    "https://vuolo.github.io/x/softhaus_/02.jpg?v=20261207-0636",
+    "https://vuolo.github.io/x/softhaus_/03.jpg?v=20261207-0636",
+    "https://vuolo.github.io/x/softhaus_/04.jpg?v=20261207-0636"
   ],
   "caption_url": "https://vuolo.github.io/x/softhaus_/caption.txt",
   "shortcut_url": "https://vuolo.github.io/x/softhaus_/softhaus%20post.shortcut",
@@ -18,6 +18,6 @@
   "account": "softhaus",
   "handle": "softhaus_",
   "queue_url": "https://vuolo.github.io/x/softhaus_/queue.json",
-  "notes": "AM post Sun Dec 6 2026, 9:27 AM ET (ideas/post-09, cliff house). PM planned 6:52 PM ET: ideas/post-06 (pink room, not published).",
-  "version": "20261206-0640"
+  "notes": "AM post Mon Dec 7 2026, 9:34 AM ET (ideas/post-06, pink room). PM planned 6:41 PM ET: ideas/post-07 (tatami, not published).",
+  "version": "20261207-0636"
 }
