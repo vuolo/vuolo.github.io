@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-07",
-  "id": "20261207-am-pink-room",
-  "caption": "a room this pink.",
+  "date": "2026-12-08",
+  "id": "20261208-am-tatami",
+  "caption": "this kind of quiet.",
   "images": [
-    "https://vuolo.github.io/x/softhaus_/01.jpg?v=20261207-0636",
-    "https://vuolo.github.io/x/softhaus_/02.jpg?v=20261207-0636",
-    "https://vuolo.github.io/x/softhaus_/03.jpg?v=20261207-0636",
-    "https://vuolo.github.io/x/softhaus_/04.jpg?v=20261207-0636"
+    "https://vuolo.github.io/x/softhaus_/01.jpg?v=20261208-0630",
+    "https://vuolo.github.io/x/softhaus_/02.jpg?v=20261208-0630",
+    "https://vuolo.github.io/x/softhaus_/03.jpg?v=20261208-0630",
+    "https://vuolo.github.io/x/softhaus_/04.jpg?v=20261208-0630"
   ],
   "caption_url": "https://vuolo.github.io/x/softhaus_/caption.txt",
   "shortcut_url": "https://vuolo.github.io/x/softhaus_/softhaus%20post.shortcut",
@@ -18,6 +18,6 @@
   "account": "softhaus",
   "handle": "softhaus_",
   "queue_url": "https://vuolo.github.io/x/softhaus_/queue.json",
-  "notes": "AM post Mon Dec 7 2026, 9:34 AM ET (ideas/post-06, pink room). PM planned 6:41 PM ET: ideas/post-07 (tatami, not published).",
-  "version": "20261207-0636"
+  "notes": "AM post Tue Dec 8 2026, 9:18 AM ET (ideas/post-07, tatami). One post a day (hustle/weekly-report guidance). Next in bank: ideas/post-12 conversation pit, then post-10, post-11.",
+  "version": "20261208-0630"
 }
